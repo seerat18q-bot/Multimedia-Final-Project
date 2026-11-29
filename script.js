@@ -297,7 +297,7 @@ const projects = [
     icon: "🎨",
     description: "Digital posters and creative graphic design experiments.",
     tools: "Photoshop, Canva, Illustrator",
-    url: "projects/graphic-design.html",
+    url: "assets/projects/Banner.jpg",
     src: "assets/projects/Banner.jpg",
     type: "image"
   },
@@ -308,8 +308,8 @@ const projects = [
     icon: "🎬",
     description: "Video editing, storytelling and multimedia presentations.",
     tools: "Premiere Pro, CapCut",
-    url: "projects/video-production.html",
-    src: "assets/projects/Project 2 final.mp4",
+    url: "assets/projects/Project%202%20final.mp4",
+    src: "assets/projects/Project%202%20final.mp4",
     type: "video"
   },
   {
@@ -319,7 +319,7 @@ const projects = [
     icon: "✨",
     description: "Animated graphics and creative motion design.",
     tools: "After Effects",
-    url: "projects/motion-graphics.html",
+    url: "assets/projects/animation.gif",
     src: "assets/projects/animation.gif",
     type: "gif"
   },
@@ -330,7 +330,7 @@ const projects = [
     icon: "💻",
     description: "Interactive digital interfaces and creative web experiences.",
     tools: "HTML, CSS, JavaScript",
-    url: "projects/web-design.html",
+    url: "assets/projects/webpage/index.html",
     src: "assets/projects/webpage/index.html",
     type: "website"
   }
@@ -641,6 +641,7 @@ function showQuizResult() {
 
 // PROJECT GALLERY
 
+
 function renderProjects() {
   const grid = document.getElementById("projectGrid");
 
@@ -668,26 +669,39 @@ function renderProjects() {
 
     return `
       <article class="project-card">
+
         <div class="project-preview">
           ${preview}
         </div>
 
         <div class="project-info">
           <span class="project-category">${project.category}</span>
-          <h3>${project.icon} ${project.title}</h3>
-          <p>${project.description}</p>
-          <p class="project-tools"><strong>Tools:</strong> ${project.tools}</p>
 
-          <a class="project-open" href="${project.url}">
-            Explore Project <span>↗</span>
+          <h3>${project.icon} ${project.title}</h3>
+
+          <p>${project.description}</p>
+
+          <p class="project-tools">
+            <strong>Tools:</strong> ${project.tools}
+          </p>
+
+          <a
+            class="project-open"
+            href="${project.url}"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Explore Project ↗
           </a>
         </div>
+
       </article>
     `;
   }).join("");
 }
 
 renderProjects();
+
 // PROJECT MODAL
 
 function openProject(id) {
