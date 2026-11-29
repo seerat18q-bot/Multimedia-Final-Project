@@ -1,0 +1,427 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore multimedia through interactive lessons, creative experiments and quizzes.">
+  <meta name="theme-color" content="#101321">
+  <title>MULTIVERSE | Explore. Create. Experience.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <a href="#home" class="brand">
+      <span class="brand-icon">M</span>
+      MULTI<span>VERSE</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#lessons" class="nav-link">Learn</a>
+      <a href="#lab" class="nav-link">Creative Lab</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#about" class="nav-link">About</a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☀</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">
+          <span class="live-dot"></span>
+          YOUR INTERACTIVE MULTIMEDIA WORLD
+        </div>
+
+        <h1>
+          Discover the art<br>
+          of <span class="gradient-text">Multimedia.</span>
+        </h1>
+
+        <p class="hero-description">
+          Explore the creative universe of images, sound, video,
+          animation and design. Learn something new, experiment
+          with ideas and bring your imagination to life.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#lessons" class="btn btn-primary">
+            Start Exploring <span>→</span>
+          </a>
+          <a href="#projects" class="btn btn-outline">
+            View Projects
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <strong>06+</strong>
+            <span>Learning Modules</span>
+          </div>
+          <div>
+            <strong>100%</strong>
+            <span>Interactive Learning</span>
+          </div>
+          <div>
+            <strong>∞</strong>
+            <span>Creative Possibilities</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-glow"></div>
+
+        <div class="floating-card card-image">
+          <span>🖼️</span><small>IMAGE</small>
+        </div>
+        <div class="floating-card card-video">
+          <span>🎬</span><small>VIDEO</small>
+        </div>
+        <div class="floating-card card-audio">
+          <span>🎧</span><small>AUDIO</small>
+        </div>
+        <div class="floating-card card-animation">
+          <span>✨</span><small>ANIMATION</small>
+        </div>
+
+        <div class="hero-center">
+          <div class="center-symbol">M</div>
+          <h3>CREATE<br>WITHOUT LIMITS</h3>
+          <p>Ideas become experiences.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="intro-section section">
+      <div class="section-heading">
+        <span class="eyebrow">THE WORLD OF MULTIMEDIA</span>
+        <h2>One world. <span class="gradient-text">Many dimensions.</span></h2>
+        <p>
+          Multimedia brings different forms of media together
+          to create engaging digital experiences.
+        </p>
+      </div>
+
+      <div class="media-grid">
+        <div class="media-card purple-card">
+          <div class="media-icon">🖼️</div>
+          <h3>Images</h3>
+          <p>Communicate ideas through photographs, illustrations and digital graphics.</p>
+          <span>01 / VISUAL</span>
+        </div>
+
+        <div class="media-card blue-card">
+          <div class="media-icon">🎧</div>
+          <h3>Audio</h3>
+          <p>Bring experiences to life through music, narration and sound effects.</p>
+          <span>02 / SOUND</span>
+        </div>
+
+        <div class="media-card pink-card">
+          <div class="media-icon">🎬</div>
+          <h3>Video</h3>
+          <p>Tell powerful stories through moving pictures and visual sequences.</p>
+          <span>03 / MOTION</span>
+        </div>
+
+        <div class="media-card green-card">
+          <div class="media-icon">✨</div>
+          <h3>Animation</h3>
+          <p>Transform illustrations and objects into engaging moving experiences.</p>
+          <span>04 / CREATIVITY</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEARNING SECTION -->
+    <section class="learning-section section" id="lessons">
+      <div class="section-heading">
+        <span class="eyebrow">YOUR LEARNING JOURNEY</span>
+        <h2>Explore. Learn. <span class="gradient-text">Master.</span></h2>
+        <p>Choose a topic, explore the concepts and test your knowledge.</p>
+      </div>
+
+      <div class="progress-panel">
+        <div>
+          <span class="progress-label">YOUR LEARNING PROGRESS</span>
+          <h3 id="progressText">0% Completed</h3>
+          <p id="progressSubtext">Start your first lesson today!</p>
+        </div>
+        <div class="progress-ring" id="progressRing">
+          <span id="progressNumber">0%</span>
+        </div>
+      </div>
+
+      <div class="lesson-toolbar">
+        <div class="search-box">
+          <span>⌕</span>
+          <input type="search" id="lessonSearch" placeholder="Search lessons...">
+        </div>
+        <div class="filter-buttons" id="lessonFilters">
+          <button class="filter-btn active" data-filter="All">All</button>
+          <button class="filter-btn" data-filter="Fundamentals">Basics</button>
+          <button class="filter-btn" data-filter="Visual Media">Visual</button>
+          <button class="filter-btn" data-filter="Audio Media">Audio</button>
+          <button class="filter-btn" data-filter="Video Media">Video</button>
+          <button class="filter-btn" data-filter="Animation">Animation</button>
+        </div>
+      </div>
+
+      <div class="lesson-grid" id="lessonGrid"></div>
+    </section>
+
+    <!-- LESSON VIEW -->
+    <section class="lesson-view section hidden" id="lessonView">
+      <button class="back-button" id="backToLessons">← Back to lessons</button>
+
+      <div class="lesson-container">
+        <div class="lesson-header">
+          <span class="eyebrow" id="lessonCategory">LESSON</span>
+          <h2 id="lessonTitle">Lesson title</h2>
+          <p id="lessonDescription"></p>
+          <div class="lesson-meta" id="lessonMeta"></div>
+        </div>
+
+        <div class="lesson-body" id="lessonBody"></div>
+
+        <div class="lesson-actions">
+          <button class="btn btn-primary" id="startQuiz">
+            Take the Quiz →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ VIEW -->
+    <section class="quiz-view section hidden" id="quizView">
+      <div class="quiz-container">
+        <button class="back-button" id="backToLesson">← Back to lesson</button>
+
+        <div class="quiz-heading">
+          <span class="eyebrow">KNOWLEDGE CHECK</span>
+          <h2>Time to test <span class="gradient-text">your skills.</span></h2>
+          <p>Choose the correct answer for each question.</p>
+        </div>
+
+        <div class="quiz-progress">
+          <span id="quizProgressText">Question 1</span>
+          <div class="progress-track">
+            <div id="quizProgressBar"></div>
+          </div>
+        </div>
+
+        <div id="quizContent"></div>
+        <div id="quizResult" class="quiz-result hidden"></div>
+      </div>
+    </section>
+
+    <!-- CREATIVE LAB -->
+    <section class="lab-section section" id="lab">
+      <div class="section-heading">
+        <span class="eyebrow">EXPERIMENT. PLAY. CREATE.</span>
+        <h2>Welcome to the <span class="gradient-text">Creative Lab.</span></h2>
+        <p>Explore multimedia concepts by experimenting with them yourself.</p>
+      </div>
+
+      <div class="lab-grid">
+
+        <div class="lab-card color-lab">
+          <div class="lab-card-top">
+            <span class="lab-icon">🎨</span>
+            <span class="lab-tag">DESIGN EXPERIMENT</span>
+          </div>
+          <h3>Colour Explorer</h3>
+          <p>Choose a colour and watch your design transform.</p>
+
+          <div class="color-preview" id="colorPreview">
+            <div class="preview-window">
+              <span>CREATIVE</span>
+              <strong>Think<br>Different.</strong>
+              <small>Explore your imagination.</small>
+            </div>
+          </div>
+
+          <div class="color-controls">
+            <label for="colorPicker">Choose your colour</label>
+            <input type="color" id="colorPicker" value="#8b5cf6">
+            <span id="colorValue">#8B5CF6</span>
+          </div>
+        </div>
+
+        <div class="lab-card type-lab">
+          <div class="lab-card-top">
+            <span class="lab-icon">🔤</span>
+            <span class="lab-tag">TYPOGRAPHY EXPERIMENT</span>
+          </div>
+          <h3>Typography Playground</h3>
+          <p>Experiment with text size and font styling.</p>
+
+          <div class="type-preview" id="typePreview">
+            Design is intelligence made visible.
+          </div>
+
+          <label for="fontSlider">Text size: <span id="fontSizeValue">30</span>px</label>
+          <input type="range" id="fontSlider" min="18" max="48" value="30">
+
+          <select id="fontSelector" class="font-select">
+            <option value="'Space Grotesk', sans-serif">Space Grotesk</option>
+            <option value="'DM Sans', sans-serif">DM Sans</option>
+            <option value="Georgia, serif">Georgia</option>
+            <option value="monospace">Monospace</option>
+          </select>
+        </div>
+
+        <div class="lab-card animation-lab">
+          <div class="lab-card-top">
+            <span class="lab-icon">✨</span>
+            <span class="lab-tag">MOTION EXPERIMENT</span>
+          </div>
+          <h3>Animation Studio</h3>
+          <p>See how movement and timing create animation.</p>
+
+          <div class="animation-stage">
+            <div class="animation-ball" id="animationBall"></div>
+          </div>
+
+          <div class="animation-controls">
+            <button class="btn btn-primary" id="playAnimation">▶ Play Animation</button>
+            <button class="btn btn-outline" id="resetAnimation">↺ Reset</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects-section section" id="projects">
+      <div class="section-heading">
+        <span class="eyebrow">MY CREATIVE UNIVERSE</span>
+        <h2>Ideas turned into <span class="gradient-text">reality.</span></h2>
+        <p>A showcase of my multimedia projects and creative experiments.</p>
+      </div>
+
+      <div class="project-toolbar">
+        <div class="search-box">
+          <span>⌕</span>
+          <input type="search" id="projectSearch" placeholder="Find a project...">
+        </div>
+        <div class="filter-buttons" id="projectFilters">
+          <button class="filter-btn active" data-filter="All">All</button>
+          <button class="filter-btn" data-filter="Graphic Design">Graphic Design</button>
+          <button class="filter-btn" data-filter="Video Editing">Video</button>
+          <button class="filter-btn" data-filter="Animation">Animation</button>
+          <button class="filter-btn" data-filter="Photography">Photography</button>
+          <button class="filter-btn" data-filter="Audio">Audio</button>
+          <button class="filter-btn" data-filter="Web Design">Web Design</button>
+        </div>
+      </div>
+
+      <div class="project-grid" id="projectGrid"></div>
+
+      <div class="project-note">
+        <span>💡</span>
+        <p>Replace the sample projects with your own creations, images and video links.</p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section section" id="about">
+      <div class="about-content">
+        <span class="eyebrow">BEHIND THE EXPERIENCE</span>
+        <h2>Creativity has<br>no <span class="gradient-text">boundaries.</span></h2>
+        <p>
+          MULTIVERSE is an interactive learning platform created to
+          introduce people to the exciting world of multimedia.
+          Its purpose is to make learning engaging through visual
+          explanations, practical experiments and interactive quizzes.
+        </p>
+        <p>
+          From digital graphics to animation and sound, discover how
+          different creative elements combine to tell stories and
+          communicate ideas.
+        </p>
+        <a href="#lessons" class="btn btn-primary">Explore the lessons →</a>
+      </div>
+
+      <div class="about-visual">
+        <div class="about-circle circle-one"></div>
+        <div class="about-circle circle-two"></div>
+        <div class="about-symbol">∞</div>
+        <span class="about-caption">IMAGINE · EXPLORE · CREATE</span>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section section" id="contact">
+      <div class="section-heading">
+        <span class="eyebrow">LET'S CONNECT</span>
+        <h2>Have an idea? <span class="gradient-text">Let's talk.</span></h2>
+        <p>Get in touch and share your thoughts about multimedia and creativity.</p>
+      </div>
+
+      <form id="contactForm" class="contact-form">
+        <div class="form-row">
+          <input type="text" id="contactName" placeholder="Your name" required>
+          <input type="email" id="contactEmail" placeholder="Your email" required>
+        </div>
+        <input type="text" id="contactSubject" placeholder="Subject" required>
+        <textarea id="contactMessage" placeholder="Write your message..." rows="5" required></textarea>
+        <button class="btn btn-primary" type="submit">Prepare Message →</button>
+        <p id="contactFeedback" class="contact-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="#home" class="brand">
+      <span class="brand-icon">M</span>
+      MULTI<span>VERSE</span>
+    </a>
+    <p>Explore. Create. Experience.</p>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#lessons">Learn</a>
+      <a href="#lab">Creative Lab</a>
+      <a href="#projects">Projects</a>
+    </div>
+    <p class="copyright">© <span id="year"></span> MULTIVERSE. Created with creativity.</p>
+  </footer>
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div class="modal hidden" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+      <div id="modalIcon" class="modal-icon"></div>
+      <span class="eyebrow" id="modalCategory"></span>
+      <h2 id="modalTitle"></h2>
+      <p id="modalDescription"></p>
+      <div class="modal-tools" id="modalTools"></div>
+      <a href="#contact" class="btn btn-primary" id="modalContact">Discuss a project →</a>
+    </div>
+  </div>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
